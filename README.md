@@ -8,6 +8,7 @@ I'm a fourth-year computer engineering student specializing in **Big Data & Arti
 
 | Project | What we built |
 | :--- | :--- |
+| [**Morocco Investment Analytics**](https://github.com/Anas023-ch/Morocco-Investment-Analytics) | An interactive Python notebook tracking investment and employment across 12 Moroccan regions and 7 sectors. It compares three regression models on synthetic data. [Download ZIP](https://github.com/Anas023-ch/Morocco-Investment-Analytics/raw/refs/heads/main/Morocco-Investment-Analytics.zip) |
 | [AI Football Scout](https://github.com/Anas023-ch/AI-Football-Scout) | A Gradio app that recommends a starting XI under tactical constraints and estimates match outcomes using a separate logistic regression model. |
 | [ECG Beat Classification](https://github.com/ecg-ml-uir/ecg-ml-uir) | A heartbeat classifier evaluated on MIT-BIH and INCART recordings, with a Streamlit demo for reviewing predictions. |
 | [PUBG Leaderboards](https://github.com/Anas023-ch/pubg-redis-leaderboards) | A real-time ranking system for 5,000 synthetic player profiles, using Redis and Lua to update scores atomically. |

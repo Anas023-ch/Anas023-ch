@@ -1,6 +1,6 @@
 ![Anas Chentouf · Big Data and Artificial Intelligence · Université Internationale de Rabat](banner.svg)
 
-I'm a fourth-year computer engineering student specializing in **Big Data & Artificial Intelligence** at UIR in Rabat, Morocco. I work on machine learning and data systems, from classifying heartbeats to updating player rankings in real time.
+I'm a fourth-year computer engineering student specializing in **Big Data & Artificial Intelligence** at Université Internationale de Rabat (UIR) in Rabat, Morocco.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anas%20Chentouf-0A66C2?style=flat-square)](https://www.linkedin.com/in/anas-chentouf-928562336/) · [chentoufanas362@gmail.com](mailto:chentoufanas362@gmail.com)
 
